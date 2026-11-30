@@ -5,7 +5,7 @@ Guidance for AI agents and humans working in this repo. Claude Code reads it thr
 ## Where things go
 
 - **Issues are the plan.** Every feature, fix, open decision and piece of work is a GitHub issue.
-- **Issue #1 is the build order** once the core issues have moved here (until then, saintego/zinespore#37).
+- **Issue #1 is the build order.** Music-only issues stay in saintego/zinespore (build order saintego/zinespore#37).
 - The concept and research notes are in saintego/zinespore IDEAS.md for now.
 
 ## Rules
